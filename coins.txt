@@ -1,0 +1,2 @@
+3 pennies 2 quarters 
+3 pennies 1 nickels 1 quarters
